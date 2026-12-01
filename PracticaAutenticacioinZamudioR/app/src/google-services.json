@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1042170854591",
+    "project_id": "ejemplologin-603ba",
+    "storage_bucket": "ejemplologin-603ba.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1042170854591:android:137ef9fb6d35520ff15a0a",
+        "android_client_info": {
+          "package_name": "zamudio.ramon.practicaautenticacioinzamudior"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHw1FtPQyrtCsPG0d_17jlWhvCn7e1HaI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
